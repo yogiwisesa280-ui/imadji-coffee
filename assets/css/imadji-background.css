@@ -1,0 +1,837 @@
+
+/* =========================================================
+   IMADJI COFFEE - PREMIUM COFFEE THEME
+   Admin | Kasir | Owner
+   AdminLTE 4
+   ========================================================= */
+
+
+/* =========================================================
+   1. COLOR PALETTE
+   ========================================================= */
+
+:root {
+    --pc-espresso: #30221c;
+    --pc-espresso-2: #3c2b23;
+    --pc-mocha: #654936;
+    --pc-caramel: #c69a6b;
+    --pc-caramel-light: #ead7bf;
+
+    --pc-background: #f5f1eb;
+    --pc-white: #ffffff;
+    --pc-surface: #fffefa;
+    --pc-surface-alt: #faf7f2;
+
+    --pc-text: #332820;
+    --pc-muted: #716256;
+    --pc-border: #e2d5c7;
+
+    --pc-shadow: 0 5px 20px rgba(48, 34, 28, 0.055);
+}
+
+
+/* =========================================================
+   2. GLOBAL
+   ========================================================= */
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    background: var(--pc-background) !important;
+    color: var(--pc-text) !important;
+}
+
+.app-wrapper,
+.app-main,
+.app-content,
+.content-wrapper {
+    background: var(--pc-background) !important;
+    color: var(--pc-text) !important;
+}
+
+.app-content {
+    min-height: calc(100vh - 130px);
+}
+
+.app-content > .container-fluid,
+.app-content-header > .container-fluid {
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.content {
+    padding: 22px;
+}
+
+/* Teks umum */
+.app-main p,
+.app-main li,
+.app-main span:not(.badge):not(.btn):not(.nav-link),
+.app-main td,
+.app-main label {
+    color: inherit;
+}
+
+/* Teks bantuan */
+.text-muted,
+.text-secondary,
+small.text-muted,
+small.text-secondary {
+    color: var(--pc-muted) !important;
+}
+
+/* Judul */
+.app-content-header h1,
+.app-content-header h2,
+.app-content-header h3,
+.content-header h1,
+.content-header h2,
+.content-header h3,
+.page-title {
+    color: var(--pc-espresso) !important;
+    font-weight: 700 !important;
+}
+
+.app-content-header h3,
+.content-header h3 {
+    font-size: 1.45rem;
+}
+
+.app-content-header p {
+    color: var(--pc-muted) !important;
+}
+
+
+/* =========================================================
+   3. SIDEBAR
+   ========================================================= */
+
+.app-sidebar {
+    background: var(--pc-espresso) !important;
+    border: none !important;
+    box-shadow: 5px 0 22px rgba(25, 17, 13, 0.12);
+}
+
+/* Brand */
+.app-sidebar .sidebar-brand {
+    min-height: 72px;
+    background: var(--pc-espresso) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.09);
+}
+
+.app-sidebar .sidebar-brand a,
+.app-sidebar .sidebar-brand .brand-text,
+.app-sidebar .sidebar-brand span {
+    color: #fff7ed !important;
+    font-size: 17px;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px;
+}
+
+/* Menu */
+.app-sidebar .nav-sidebar .nav-link,
+.app-sidebar .nav-link {
+    color: #e0d2c5 !important;
+    margin: 4px 11px;
+    padding: 11px 14px;
+    border-radius: 9px;
+    transition: all 0.2s ease;
+}
+
+.app-sidebar .nav-sidebar .nav-link:hover,
+.app-sidebar .nav-link:hover {
+    background: var(--pc-espresso-2) !important;
+    color: #ffffff !important;
+}
+
+/* Menu aktif */
+.app-sidebar .nav-sidebar .nav-link.active,
+.app-sidebar .nav-link.active {
+    background: var(--pc-caramel) !important;
+    color: var(--pc-espresso) !important;
+    font-weight: 700 !important;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.app-sidebar .nav-icon {
+    color: #c9a47e !important;
+}
+
+.app-sidebar .nav-link.active .nav-icon {
+    color: var(--pc-espresso) !important;
+}
+
+/* Teks menu dan ikon */
+.app-sidebar .nav-link p,
+.app-sidebar .nav-link .nav-icon {
+    transition: color 0.2s ease;
+}
+
+.app-sidebar .nav-link.active p {
+    color: var(--pc-espresso) !important;
+}
+
+.app-sidebar .nav-header {
+    color: #cbb49c !important;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    padding: 18px 20px 8px;
+}
+
+
+/* =========================================================
+   4. NAVBAR
+   ========================================================= */
+
+.app-header {
+    min-height: 60px;
+    background: var(--pc-white) !important;
+    border-bottom: 1px solid var(--pc-border) !important;
+    box-shadow: 0 2px 12px rgba(48,34,28,0.035);
+}
+
+.app-header .navbar-brand {
+    color: var(--pc-espresso) !important;
+    font-weight: 700 !important;
+}
+
+.app-header .nav-link,
+.app-header .navbar-nav .nav-link {
+    color: var(--pc-text) !important;
+}
+
+.app-header .nav-link:hover {
+    color: var(--pc-caramel) !important;
+}
+
+
+/* =========================================================
+   5. CARD
+   ========================================================= */
+
+.card {
+    background: var(--pc-surface) !important;
+    color: var(--pc-text) !important;
+    border: 1px solid var(--pc-border) !important;
+    border-radius: 13px !important;
+    box-shadow: var(--pc-shadow) !important;
+    overflow: hidden;
+    margin-bottom: 22px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: var(--pc-white) !important;
+    color: var(--pc-text) !important;
+    border-bottom: 1px solid var(--pc-border) !important;
+    padding: 16px 20px !important;
+}
+
+.card-header .card-title,
+.card-header h5,
+.card-header h4 {
+    color: var(--pc-espresso) !important;
+    font-size: 1.05rem;
+    font-weight: 700 !important;
+    margin: 0;
+}
+
+.card-body {
+    padding: 20px;
+    background: var(--pc-surface) !important;
+    color: var(--pc-text) !important;
+}
+
+.card-footer {
+    background: var(--pc-surface-alt) !important;
+    color: var(--pc-text) !important;
+    border-top: 1px solid var(--pc-border) !important;
+    padding: 14px 20px;
+}
+
+
+/* =========================================================
+   6. DASHBOARD SUMMARY BOX
+   ========================================================= */
+
+.small-box {
+    border-radius: 13px !important;
+    overflow: hidden;
+    box-shadow: var(--pc-shadow);
+    border: none !important;
+}
+
+.small-box .inner {
+    padding: 22px;
+}
+
+.small-box h3,
+.small-box h4 {
+    font-size: 1.65rem;
+    font-weight: 700 !important;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.small-box p {
+    font-size: 0.98rem;
+    font-weight: 500;
+}
+
+.small-box .icon {
+    opacity: 0.18;
+}
+
+.small-box .small-box-footer {
+    padding: 10px;
+}
+
+/* Warna teks dalam kartu berwarna */
+.small-box.text-bg-primary,
+.small-box.text-bg-success,
+.small-box.text-bg-danger,
+.small-box.text-bg-warning,
+.small-box.text-bg-info {
+    color: #ffffff !important;
+}
+
+.small-box.text-bg-primary *,
+.small-box.text-bg-success *,
+.small-box.text-bg-danger *,
+.small-box.text-bg-info * {
+    color: #ffffff !important;
+}
+
+.small-box.text-bg-warning,
+.small-box.text-bg-warning * {
+    color: #30221c !important;
+}
+
+
+/* =========================================================
+   7. TABLE
+   ========================================================= */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    background: var(--pc-white) !important;
+    border: 1px solid var(--pc-border);
+    border-radius: 10px;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 0 !important;
+    border-collapse: collapse !important;
+    color: var(--pc-text) !important;
+    background: var(--pc-white) !important;
+
+    --bs-table-color: var(--pc-text);
+    --bs-table-bg: var(--pc-white);
+    --bs-table-border-color: var(--pc-border);
+    --bs-table-striped-color: var(--pc-text);
+    --bs-table-striped-bg: #f4eee6;
+    --bs-table-hover-color: var(--pc-espresso);
+    --bs-table-hover-bg: #ead9c6;
+}
+
+/* Semua sel */
+.table > :not(caption) > * > * {
+    padding: 13px 14px !important;
+    color: var(--pc-text) !important;
+    border: 1px solid var(--pc-border) !important;
+    vertical-align: middle !important;
+    box-shadow: none !important;
+}
+
+/* Header */
+.table > thead > tr > th {
+    background: #76563f !important;
+    color: #ffffff !important;
+    font-size: 0.9rem;
+    font-weight: 700 !important;
+    text-align: center;
+    white-space: nowrap;
+    border-color: #96765c !important;
+}
+
+/* Isi tabel */
+.table > tbody > tr > td {
+    background: var(--pc-surface) !important;
+    color: var(--pc-text) !important;
+    font-size: 0.9rem;
+}
+
+/* Baris selang-seling */
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background: #f4eee6 !important;
+    color: var(--pc-text) !important;
+}
+
+/* Hover */
+.table-hover > tbody > tr:hover > * {
+    background: #ead9c6 !important;
+    color: var(--pc-espresso) !important;
+}
+
+/* Tabel kosong */
+.table tbody td.dataTables_empty {
+    background: var(--pc-surface) !important;
+    color: var(--pc-muted) !important;
+    padding: 25px !important;
+    text-align: center;
+}
+
+/* Tautan dalam tabel */
+.table td a:not(.btn) {
+    color: var(--pc-mocha) !important;
+}
+
+
+/* =========================================================
+   8. FORM
+   ========================================================= */
+
+.form-label,
+.form-group label,
+.form-check-label,
+label {
+    color: var(--pc-espresso) !important;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-control,
+.form-select {
+    min-height: 40px;
+    background: var(--pc-white) !important;
+    color: var(--pc-text) !important;
+    border: 1px solid #d8c5b1 !important;
+    border-radius: 8px !important;
+}
+
+.form-control::placeholder {
+    color: #81766b !important;
+    opacity: 1;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: var(--pc-white) !important;
+    color: var(--pc-text) !important;
+    border-color: var(--pc-caramel) !important;
+    box-shadow: 0 0 0 3px rgba(198,154,107,0.16) !important;
+}
+
+.form-check-input {
+    border-color: #b8a38e;
+}
+
+.form-check-input:checked {
+    background-color: var(--pc-mocha) !important;
+    border-color: var(--pc-mocha) !important;
+}
+
+
+/* =========================================================
+   9. BUTTON
+   ========================================================= */
+
+.btn {
+    border-radius: 8px !important;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--pc-mocha) !important;
+    border-color: var(--pc-mocha) !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover {
+    background: var(--pc-espresso) !important;
+    border-color: var(--pc-espresso) !important;
+    color: #ffffff !important;
+}
+
+.btn-warning {
+    background: #e5bd8c !important;
+    border-color: #e5bd8c !important;
+    color: #38271d !important;
+}
+
+.btn-warning:hover {
+    background: var(--pc-caramel) !important;
+    border-color: var(--pc-caramel) !important;
+    color: var(--pc-espresso) !important;
+}
+
+.btn-outline-primary {
+    color: var(--pc-mocha) !important;
+    border-color: var(--pc-mocha) !important;
+}
+
+.btn-outline-primary:hover {
+    background: var(--pc-mocha) !important;
+    color: #ffffff !important;
+}
+
+.btn-success {
+    color: #ffffff !important;
+}
+
+.btn-danger {
+    color: #ffffff !important;
+}
+
+.btn-secondary {
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   10. DROPDOWN
+   ========================================================= */
+
+.dropdown-menu {
+    background: var(--pc-white) !important;
+    color: var(--pc-text) !important;
+    border: 1px solid var(--pc-border) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 8px 22px rgba(48,34,28,0.10);
+}
+
+.dropdown-item {
+    color: var(--pc-text) !important;
+    padding: 9px 15px;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background: var(--pc-surface-alt) !important;
+    color: var(--pc-mocha) !important;
+}
+
+
+/* =========================================================
+   11. PAGINATION
+   ========================================================= */
+
+.pagination .page-link {
+    color: var(--pc-mocha) !important;
+    border-color: var(--pc-border) !important;
+    background: var(--pc-white) !important;
+}
+
+.pagination .page-item.active .page-link {
+    background: var(--pc-mocha) !important;
+    border-color: var(--pc-mocha) !important;
+    color: #ffffff !important;
+}
+
+.pagination .page-item.disabled .page-link {
+    color: #a69a8e !important;
+    background: #f4eee6 !important;
+}
+
+
+/* =========================================================
+   12. ALERT / NOTIFICATION
+   ========================================================= */
+
+.alert {
+    border-radius: 10px !important;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+}
+
+.alert-success {
+    background: #e7f3e9 !important;
+    color: #245b32 !important;
+    border-color: #c5dfca !important;
+}
+
+.alert-danger {
+    background: #fbe9e7 !important;
+    color: #842d28 !important;
+    border-color: #edc7c3 !important;
+}
+
+.alert-warning {
+    background: #fff3d9 !important;
+    color: #72500e !important;
+    border-color: #f0dba9 !important;
+}
+
+.alert-info {
+    background: #e5f2f7 !important;
+    color: #20566b !important;
+    border-color: #c6e0eb !important;
+}
+
+
+/* =========================================================
+   13. BADGE
+   ========================================================= */
+
+.badge {
+    font-weight: 600;
+    padding: 6px 9px;
+    border-radius: 6px;
+}
+
+
+/* =========================================================
+   14. FOOTER
+   ========================================================= */
+
+.app-footer {
+    background: var(--pc-white) !important;
+    color: var(--pc-muted) !important;
+    border-top: 1px solid var(--pc-border) !important;
+    padding: 15px 22px;
+}
+
+
+/* =========================================================
+   15. RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 991.98px) {
+    .app-content > .container-fluid,
+    .app-content-header > .container-fluid {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .content {
+        padding: 12px;
+    }
+
+    .app-content > .container-fluid,
+    .app-content-header > .container-fluid {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .app-content-header h3,
+    .content-header h3 {
+        font-size: 1.2rem;
+    }
+
+    .card {
+        margin-bottom: 16px;
+    }
+
+    .card-header {
+        padding: 14px 15px !important;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .table > :not(caption) > * > * {
+        padding: 10px !important;
+        font-size: 0.83rem;
+    }
+
+    .small-box .inner {
+        padding: 16px;
+    }
+
+    .small-box h3,
+    .small-box h4 {
+        font-size: 1.35rem;
+    }
+
+    .app-footer {
+        padding: 12px 15px;
+    }
+}
+/* Judul Dashboard */
+.dashboard-title-card {
+    background: #fffefa;
+    border: 1px solid #e2d5c7;
+    border-left: 5px solid #c69a6b;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: 0 3px 10px rgba(48, 34, 28, 0.06);
+}
+
+.dashboard-title-card h3 {
+    color: #30221c;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dashboard-title-card p {
+    color: #716256;
+    margin-bottom: 0;
+}
+
+/* Card Administrator */
+.admin-welcome-card {
+    position: relative;
+    background: linear-gradient(135deg, #30221c, #654936);
+    color: #fffefa;
+    padding: 25px 22px;
+    min-height: 125px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(48, 34, 28, 0.12);
+    margin-bottom: 1rem;
+}
+
+.admin-welcome-card .inner {
+    position: relative;
+    z-index: 2;
+}
+
+.admin-welcome-card h3 {
+    color: #fffefa;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.admin-welcome-card p {
+    color: #e2d5c7;
+    margin-bottom: 0;
+}
+
+.admin-welcome-card .small-box-icon {
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 55px;
+    color: rgba(255, 254, 250, 0.18);
+    z-index: 1;
+}
+
+/* Dashboard Owner */
+.dashboard-stat-card {
+    position: relative;
+    min-height: 135px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 3px 10px rgba(48, 34, 28, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(48, 34, 28, 0.13);
+}
+
+.dashboard-stat-card .inner {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    padding-right: 75px;
+}
+
+.dashboard-stat-card .inner h3 {
+    font-size: clamp(19px, 2vw, 27px);
+    font-weight: 700;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-stat-card .inner p {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.dashboard-stat-card .dashboard-icon {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+    font-size: 38px;
+    opacity: 0.22;
+    pointer-events: none;
+}
+
+.dashboard-table-card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.dashboard-table-card .card-header {
+    padding: 16px 20px;
+}
+
+.dashboard-table-card .card-body {
+    padding: 20px;
+}
+
+.dashboard-table-card table {
+    margin-bottom: 0;
+    white-space: nowrap;
+}
+
+@media (max-width: 576px) {
+    .dashboard-stat-card {
+        min-height: 115px;
+    }
+
+    .dashboard-stat-card .inner {
+        padding: 15px;
+        padding-right: 55px;
+    }
+
+    .dashboard-stat-card .inner h3 {
+        font-size: 19px;
+    }
+
+    .dashboard-stat-card .dashboard-icon {
+        right: 12px;
+        font-size: 28px;
+    }
+
+    .dashboard-table-card .card-body {
+        padding: 12px;
+    }
+}
+/* Card khusus judul halaman */
+.page-heading-card {
+    background: #fffefa;
+    border: 1px solid #e2d5c7;
+    border-left: 5px solid #c69a6b;
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 3px 10px rgba(48, 34, 28, 0.06);
+}
+
+.page-heading-card h3 {
+    color: #30221c;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.page-heading-card p {
+    color: #716256;
+    font-size: 14px;
+    margin: 0;
+}
+.page-heading-card {
+    margin-top: 20px !important;
+}
