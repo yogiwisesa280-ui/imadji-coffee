@@ -55,6 +55,11 @@ $edit = isset($menu);
                               ? site_url('menu/update/' . $menu->id)
                               : site_url('menu/simpan'); ?>">
 
+                        <!-- TOKEN CSRF -->
+                        <input type="hidden"
+                               name="<?= $this->security->get_csrf_token_name(); ?>"
+                               value="<?= $this->security->get_csrf_hash(); ?>">
+
                         <!-- NAMA MENU -->
                         <div class="mb-3">
                             <label for="nama_menu" class="form-label">

@@ -1,4 +1,3 @@
-
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
@@ -265,11 +264,10 @@ class Pesanan_model extends CI_Model
             );
         }
 
-        // LINDUNGI PESANAN YANG SUDAH SELESAI ATAU DIBAYAR
+        // LINDUNGI PESANAN YANG SUDAH SELESAI ATAU MASIH DIBAYAR
         if (
             $pesanan->status_pesanan === 'selesai' ||
-            $pesanan->status_pembayaran === 'berhasil' ||
-            $pesanan->status_pembayaran === 'dikembalikan'
+            $pesanan->status_pembayaran === 'berhasil'
         ) {
             $this->db->trans_rollback();
 
